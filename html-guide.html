@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML 처음 배우기</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <h1>HTML 처음 배우기</h1>
+  <p>HTML을 전혀 몰라도 괜찮습니다. 위에서 아래로 차례대로 읽어 보세요.<br>
+  각 단원마다 <b>코드</b>와 그 코드의 <b>실제 결과</b>를 함께 보여줍니다.</p>
+
+  <h2>목차</h2>
+  <ol>
+    <li><a href="#what">HTML이란?</a></li>
+    <li><a href="#tag">태그의 기본 모양</a></li>
+    <li><a href="#structure">웹 페이지의 기본 뼈대</a></li>
+    <li><a href="#heading">제목과 문단</a></li>
+    <li><a href="#text">글자 꾸미기</a></li>
+    <li><a href="#list">목록</a></li>
+    <li><a href="#link">링크</a></li>
+    <li><a href="#image">이미지</a></li>
+    <li><a href="#table">표</a></li>
+    <li><a href="#form">입력창과 버튼</a></li>
+    <li><a href="#comment">주석</a></li>
+    <li><a href="#next">다음 단계</a></li>
+  </ol>
+
+  <hr>
+
+  <h2 id="what">1. HTML이란?</h2>
+  <p><b>HTML</b>은 웹 페이지의 <b>내용과 구조</b>를 적는 언어입니다.</p>
+  <p>"여기는 제목이고, 여기는 문단이고, 여기는 링크야"라고 브라우저에게 알려주는 표시라고 생각하면 됩니다.</p>
+  <ul>
+    <li>HTML = 집의 <b>뼈대</b> (무엇이 어디에 있는지)</li>
+    <li>CSS = 집의 <b>인테리어</b> (색, 크기, 배치) — 지금은 몰라도 됩니다</li>
+    <li>JavaScript = 집의 <b>전기와 기계</b> (움직임) — 이것도 나중에</li>
+  </ul>
+  <p>이 페이지의 글과 구조는 HTML이고, 색과 모양은 <code>style.css</code> 파일(CSS)이 담당합니다. 위 <code>&lt;head&gt;</code> 안의 <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> 한 줄이 둘을 연결합니다.</p>
+
+  <hr>
+
+  <h2 id="tag">2. 태그의 기본 모양</h2>
+  <p>HTML은 <b>태그</b>로 이루어져 있습니다. 태그는 꺾쇠 <code>&lt; &gt;</code> 안에 이름을 적은 것입니다.</p>
+  <pre>&lt;p&gt;안녕하세요&lt;/p&gt;</pre>
+  <ul>
+    <li><code>&lt;p&gt;</code> : <b>여는 태그</b> (여기서부터 시작)</li>
+    <li>안녕하세요 : <b>내용</b></li>
+    <li><code>&lt;/p&gt;</code> : <b>닫는 태그</b> (여기서 끝, 슬래시 <code>/</code>가 붙음)</li>
+  </ul>
+  <p>대부분의 태그는 이렇게 <b>열고 → 내용 → 닫고</b> 순서로 씁니다.</p>
+
+  <h3>속성</h3>
+  <p>여는 태그 안에 추가 정보를 적을 수 있고, 이를 <b>속성</b>이라고 합니다.</p>
+  <pre>&lt;a href="https://www.google.com"&gt;구글&lt;/a&gt;</pre>
+  <p><code>href</code>가 속성 이름, <code>"https://www.google.com"</code>이 속성 값입니다. (링크 주소를 알려주는 역할)</p>
+
+  <hr>
+
+  <h2 id="structure">3. 웹 페이지의 기본 뼈대</h2>
+  <p>모든 HTML 파일은 거의 같은 뼈대로 시작합니다.</p>
+  <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;브라우저 탭에 보일 제목&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  여기에 화면에 보일 내용을 적습니다.
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+  <ul>
+    <li><code>&lt;!DOCTYPE html&gt;</code> : "이 문서는 HTML이야"라는 선언</li>
+    <li><code>&lt;html&gt;</code> : 문서 전체를 감싸는 가장 큰 상자</li>
+    <li><code>&lt;head&gt;</code> : 화면에는 안 보이는 설정 정보 (탭 제목, 글자 인코딩 등)</li>
+    <li><code>&lt;title&gt;</code> : 브라우저 탭에 표시되는 이름 (지금 이 페이지 탭을 보세요!)</li>
+    <li><code>&lt;body&gt;</code> : <b>화면에 실제로 보이는 모든 내용</b></li>
+  </ul>
+
+  <hr>
+
+  <h2 id="heading">4. 제목과 문단</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;h1&gt;가장 큰 제목&lt;/h1&gt;
+&lt;h2&gt;두 번째 제목&lt;/h2&gt;
+&lt;h3&gt;세 번째 제목&lt;/h3&gt;
+&lt;p&gt;이것은 문단입니다.&lt;/p&gt;</pre>
+  <h3>결과</h3>
+  <h1>가장 큰 제목</h1>
+  <h2>두 번째 제목</h2>
+  <h3>세 번째 제목</h3>
+  <p>이것은 문단입니다.</p>
+  <p>팁: <code>h1</code>부터 <code>h6</code>까지 있으며, 숫자가 작을수록 더 중요한 제목입니다. <code>h1</code>은 페이지에 보통 하나만 씁니다.</p>
+
+  <hr>
+
+  <h2 id="text">5. 글자 꾸미기</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;b&gt;굵은 글씨&lt;/b&gt;
+&lt;i&gt;기울어진 글씨&lt;/i&gt;
+&lt;u&gt;밑줄 글씨&lt;/u&gt;
+첫째 줄&lt;br&gt;둘째 줄
+&lt;hr&gt;</pre>
+  <h3>결과</h3>
+  <p><b>굵은 글씨</b> / <i>기울어진 글씨</i> / <u>밑줄 글씨</u></p>
+  <p>첫째 줄<br>둘째 줄</p>
+  <hr>
+  <p>참고: <code>&lt;br&gt;</code>(줄바꿈)과 <code>&lt;hr&gt;</code>(가로줄)은 내용이 없어서 <b>닫는 태그가 필요 없습니다</b>.</p>
+
+  <hr>
+
+  <h2 id="list">6. 목록</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;ul&gt;
+  &lt;li&gt;사과&lt;/li&gt;
+  &lt;li&gt;바나나&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;첫 번째&lt;/li&gt;
+  &lt;li&gt;두 번째&lt;/li&gt;
+&lt;/ol&gt;</pre>
+  <h3>결과</h3>
+  <ul>
+    <li>사과</li>
+    <li>바나나</li>
+  </ul>
+  <ol>
+    <li>첫 번째</li>
+    <li>두 번째</li>
+  </ol>
+  <p><code>ul</code>은 점 목록(순서 없음), <code>ol</code>은 숫자 목록(순서 있음), <code>li</code>는 목록의 각 항목입니다.</p>
+
+  <hr>
+
+  <h2 id="link">7. 링크</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;a href="https://www.naver.com"&gt;네이버로 이동&lt;/a&gt;
+&lt;a href="index.html"&gt;내 첫 웹 페이지로 이동&lt;/a&gt;</pre>
+  <h3>결과</h3>
+  <p><a href="https://www.naver.com">네이버로 이동</a></p>
+  <p><a href="index.html">내 첫 웹 페이지로 이동</a></p>
+  <p><code>a</code>는 anchor(닻)의 약자이고, <code>href</code>에 이동할 주소를 적습니다. 인터넷 주소뿐 아니라 내 컴퓨터의 다른 HTML 파일 이름도 쓸 수 있습니다.</p>
+
+  <hr>
+
+  <h2 id="image">8. 이미지</h2>
+  <h3>코드</h3>
+  <pre>&lt;img src="photo.jpg" alt="사진 설명" width="200"&gt;</pre>
+  <ul>
+    <li><code>src</code> : 이미지 파일의 위치</li>
+    <li><code>alt</code> : 이미지를 못 볼 때 대신 보여줄 설명 (꼭 적는 습관을 들이세요)</li>
+    <li><code>width</code> : 가로 크기</li>
+  </ul>
+  <h3>결과</h3>
+  <p>이 폴더에 <code>photo.jpg</code>가 없으면 아래처럼 설명 글자만 보입니다. 사진 파일을 같은 폴더에 넣고 이름을 맞춰 보세요.</p>
+  <img src="photo.jpg" alt="(photo.jpg 파일이 아직 없어서 이 설명이 보입니다)" width="200">
+  <p><code>&lt;img&gt;</code>도 닫는 태그가 없습니다.</p>
+
+  <hr>
+
+  <h2 id="table">9. 표</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;이름&lt;/th&gt;
+    &lt;th&gt;나이&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;철수&lt;/td&gt;
+    &lt;td&gt;20&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</pre>
+  <h3>결과</h3>
+  <table border="1">
+    <tr>
+      <th>이름</th>
+      <th>나이</th>
+    </tr>
+    <tr>
+      <td>철수</td>
+      <td>20</td>
+    </tr>
+  </table>
+  <ul>
+    <li><code>table</code> : 표 전체</li>
+    <li><code>tr</code> : 가로 한 줄 (row)</li>
+    <li><code>th</code> : 제목 칸 (header)</li>
+    <li><code>td</code> : 일반 칸 (data)</li>
+  </ul>
+
+  <hr>
+
+  <h2 id="form">10. 입력창과 버튼</h2>
+  <h3>코드</h3>
+  <pre>
+&lt;input type="text" placeholder="이름을 입력하세요"&gt;
+&lt;input type="checkbox"&gt; 동의합니다
+&lt;button&gt;확인&lt;/button&gt;</pre>
+  <h3>결과</h3>
+  <p>
+    <input type="text" placeholder="이름을 입력하세요">
+    <input type="checkbox"> 동의합니다
+    <button>확인</button>
+  </p>
+  <p>직접 입력해 보세요. 다만 버튼을 눌러도 아직 아무 일도 일어나지 않습니다. 버튼에 동작을 주려면 JavaScript가 필요합니다.</p>
+
+  <hr>
+
+  <h2 id="comment">11. 주석</h2>
+  <p>주석은 화면에는 나오지 않고, 코드를 쓰는 사람을 위한 메모입니다.</p>
+  <pre>&lt;!-- 이 줄은 화면에 보이지 않습니다 --&gt;</pre>
+  <!-- 이 줄은 화면에 보이지 않습니다 -->
+  <p>이 단원 위에 주석이 하나 숨어 있습니다. 브라우저에서 보이지 않지만 파일을 열어보면 있습니다.</p>
+
+  <hr>
+
+  <h2 id="next">12. 다음 단계</h2>
+  <ol>
+    <li>이 파일(<code>html-guide.html</code>)을 VS Code로 열어서 코드와 화면을 비교해 보세요.</li>
+    <li><code>index.html</code>의 글자를 바꾸고 저장한 뒤, 브라우저에서 새로고침(F5) 해보세요.</li>
+    <li>태그를 하나씩 직접 추가해 보세요. 틀려도 괜찮고, 틀리면 화면이 이상해질 뿐입니다.</li>
+    <li>익숙해지면 <b>CSS</b>를 배워 색과 배치를 꾸며 보세요.</li>
+  </ol>
+
+  <hr>
+  <p><a href="#what">맨 위로</a> | <a href="index.html">내 첫 웹 페이지</a></p>
+
+</body>
+</html>
